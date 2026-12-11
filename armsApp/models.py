@@ -1,10 +1,10 @@
-from distutils.command.upload import upload
+#from distutils.command.upload import upload
 from email.policy import default
 from django.db import models
 from django.utils import timezone
 from django.db.models.signals import post_save
 from django.dispatch import receiver
-import qrcode
+#import qrcode
 from PIL import Image
 from django.contrib.auth.models import User
 

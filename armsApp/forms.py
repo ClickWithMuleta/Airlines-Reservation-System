@@ -2,7 +2,7 @@ from secrets import choice
 from django import forms
 from numpy import require
 from armsApp import models
-import qrcode
+#import qrcode
 from django.contrib.auth.forms import UserCreationForm,PasswordChangeForm, UserChangeForm
 from django.contrib.auth.models import User
 
