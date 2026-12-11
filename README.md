@@ -174,4 +174,4 @@ For a production deployment:
 
 ## License
 
-No license file is currently included. Add one before distributing or publishing this project publicly.
+This project is licensed under the MIT License. See the LICENSE file for details.
